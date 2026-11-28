@@ -1,0 +1,6 @@
+{
+  "name": "HOM'17",
+  "description": "HOM'17 - Good Food, Good Mood. Digital menu for Cafe HOM'17 in Anand, Gujarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

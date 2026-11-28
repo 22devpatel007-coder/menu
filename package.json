@@ -1,0 +1,22 @@
+{
+  "name": "hom17-menu",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "NODE_ENV=production vite build",
+    "preview": "vite preview",
+    "lint": "node --check vite.config.js src/lib/getMenu.js src/lib/format.js src/lib/useReveal.js"
+  },
+  "dependencies": {
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0"
+  }
+}
