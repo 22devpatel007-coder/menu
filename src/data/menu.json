@@ -13,15 +13,16 @@
     "tagline": "Good Food, Good Mood",
     "address": "G/5, Anushambhu Vandana Building, Karamsad-Vidhyanagar Road, Near ISKCON, Anand, Gujarat 388120",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+HOM%2717+Anand",
-    "phone": "",
+    "phone": "+919876543211",
     "instagram": "",
     "hours": "",
     "currencySymbol": "₹",
     "logo": "/assets/aistudio/logo.png",
     "socialLinks": [
-      { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/cafehome17_" },
+      { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/cafehom17_?dmpr=MTd2MnZtYWRweWdpbA==" },
       { "id": "google-review", "label": "Review us", "url": "https://scan4feedback.com/r/cafe-hom-17-vvn" },
-      { "id": "google-maps", "label": "Find us", "url": "https://www.google.com/maps/search/?api=1&query=Cafe+HOM%2717+Anand" }
+      { "id": "google-maps", "label": "Find us", "url": "https://www.google.com/maps/search/?api=1&query=Cafe+HOM%2717+Anand" },
+      { "id": "phone", "label": "Call us", "url": "tel:+919876543211" }
     ]
   },
   "categories": [
