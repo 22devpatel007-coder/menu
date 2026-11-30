@@ -17,7 +17,7 @@
     "instagram": "",
     "hours": "",
     "currencySymbol": "₹",
-    "logo": "/assets/aistudio/image_461e7b5e.png"
+    "logo": "/assets/aistudio/logo.png"
   },
   "categories": [
     {
@@ -25,13 +25,55 @@
       "name": "Burger Bites",
       "image": "/src/assets/images/burger.jpg",
       "items": [
-        { "id": "veg-burger", "name": "Veg Burger", "price": 69, "available": true, "image": "" },
-        { "id": "tandoori-burger", "name": "Tandoori Burger", "price": 79, "available": true, "image": "" },
-        { "id": "bbq-burger", "name": "BBQ Burger", "price": 79, "available": true, "image": "" },
-        { "id": "chutney-burger", "name": "Chutney Burger", "price": 79, "available": true, "image": "" },
-        { "id": "peri-peri-burger", "name": "Peri Peri Burger", "price": 89, "available": true, "image": "" },
-        { "id": "schezwan-burger", "name": "Schezwan Burger", "price": null, "available": true, "image": "" },
-        { "id": "17s-special-burger", "name": "17's Special Burger", "price": 110, "available": true, "image": "" }
+        {
+          "id": "veg-burger",
+          "name": "Veg Burger",
+          "price": 69,
+          "available": true,
+          "image": "/src/assets/images/items/veg-burger.jpg"
+        },
+        {
+          "id": "tandoori-burger",
+          "name": "Tandoori Burger",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/tandoori-burger.jpg"
+        },
+        {
+          "id": "bbq-burger",
+          "name": "BBQ Burger",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/bbq-burger.jpg"
+        },
+        {
+          "id": "chutney-burger",
+          "name": "Chutney Burger",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/chutney-burger.jpg"
+        },
+        {
+          "id": "peri-peri-burger",
+          "name": "Peri Peri Burger",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/peri-peri-burger.jpg"
+        },
+        {
+          "id": "schezwan-burger",
+          "name": "Schezwan Burger",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/schezwan-burger.jpg"
+        },
+        {
+          "id": "17s-special-burger",
+          "name": "17's Special Burger",
+          "price": 110,
+          "available": true,
+          "image": "/src/assets/images/items/17s-special-burger.jpg"
+        }
       ]
     },
     {
@@ -39,12 +81,48 @@
       "name": "Fries Factory",
       "image": "/src/assets/images/fries.jpg",
       "items": [
-        { "id": "normal-fries", "name": "Normal Fries", "price": 89, "available": true, "image": "" },
-        { "id": "salty-fries", "name": "Salty Fries", "price": 89, "available": true, "image": "" },
-        { "id": "peri-peri-fries", "name": "Peri Peri Fries", "price": 99, "available": true, "image": "" },
-        { "id": "cheesy-fries", "name": "Cheesy Fries", "price": 110, "available": true, "image": "" },
-        { "id": "tandoori-fries", "name": "Tandoori Fries", "price": 99, "available": true, "image": "" },
-        { "id": "17s-special-fries", "name": "17's Special Fries", "price": 120, "available": true, "image": "" }
+        {
+          "id": "normal-fries",
+          "name": "Normal Fries",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/normal-fries.jpg"
+        },
+        {
+          "id": "salty-fries",
+          "name": "Salty Fries",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/salty-fries.jpg"
+        },
+        {
+          "id": "peri-peri-fries",
+          "name": "Peri Peri Fries",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/peri-peri-fries.jpg"
+        },
+        {
+          "id": "cheesy-fries",
+          "name": "Cheesy Fries",
+          "price": 110,
+          "available": true,
+          "image": "/src/assets/images/items/cheesy-fries.jpg"
+        },
+        {
+          "id": "tandoori-fries",
+          "name": "Tandoori Fries",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/tandoori-fries.jpg"
+        },
+        {
+          "id": "17s-special-fries",
+          "name": "17's Special Fries",
+          "price": 120,
+          "available": true,
+          "image": "/src/assets/images/items/17s-special-fries.jpg"
+        }
       ]
     },
     {
@@ -52,11 +130,41 @@
       "name": "Pizza Perfection",
       "image": "/src/assets/images/pizza.jpg",
       "items": [
-        { "id": "margherita-pizza", "name": "Margherita Pizza", "price": null, "available": true, "image": "" },
-        { "id": "farm-fresh-pizza", "name": "Farm Fresh Pizza", "price": null, "available": true, "image": "" },
-        { "id": "peri-peri-veg-pizza", "name": "Peri Peri Veg Pizza", "price": null, "available": true, "image": "" },
-        { "id": "paneer-veg-pizza", "name": "Paneer Veg Pizza", "price": null, "available": true, "image": "" },
-        { "id": "cheese-corn-pizza", "name": "Cheese Corn Pizza", "price": null, "available": true, "image": "" }
+        {
+          "id": "margherita-pizza",
+          "name": "Margherita Pizza",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/margherita-pizza.jpg"
+        },
+        {
+          "id": "farm-fresh-pizza",
+          "name": "Farm Fresh Pizza",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/farm-fresh-pizza.jpg"
+        },
+        {
+          "id": "peri-peri-veg-pizza",
+          "name": "Peri Peri Veg Pizza",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/peri-peri-veg-pizza.jpg"
+        },
+        {
+          "id": "paneer-veg-pizza",
+          "name": "Paneer Veg Pizza",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/paneer-veg-pizza.jpg"
+        },
+        {
+          "id": "cheese-corn-pizza",
+          "name": "Cheese Corn Pizza",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/cheese-corn-pizza.jpg"
+        }
       ]
     },
     {
@@ -64,10 +172,34 @@
       "name": "Pasta Panty",
       "image": "/src/assets/images/pasta.jpg",
       "items": [
-        { "id": "red-sauce-pasta", "name": "Red Sauce Pasta", "price": 129, "available": true, "image": "" },
-        { "id": "white-sauce-pasta", "name": "White Sauce Pasta", "price": 149, "available": true, "image": "" },
-        { "id": "pink-sauce-pasta", "name": "Pink Sauce Pasta", "price": 169, "available": true, "image": "" },
-        { "id": "17s-special-pasta-stick", "name": "17's Special Pasta Stick", "price": 199, "available": true, "image": "" }
+        {
+          "id": "red-sauce-pasta",
+          "name": "Red Sauce Pasta",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/red-sauce-pasta.jpg"
+        },
+        {
+          "id": "white-sauce-pasta",
+          "name": "White Sauce Pasta",
+          "price": 149,
+          "available": true,
+          "image": "/src/assets/images/items/white-sauce-pasta.jpg"
+        },
+        {
+          "id": "pink-sauce-pasta",
+          "name": "Pink Sauce Pasta",
+          "price": 169,
+          "available": true,
+          "image": "/src/assets/images/items/pink-sauce-pasta.jpg"
+        },
+        {
+          "id": "17s-special-pasta-stick",
+          "name": "17's Special Pasta Stick",
+          "price": 199,
+          "available": true,
+          "image": "/src/assets/images/items/17s-special-pasta-stick.jpg"
+        }
       ]
     },
     {
@@ -75,15 +207,69 @@
       "name": "Sandwich Studio",
       "image": "/src/assets/images/sandwich.jpg",
       "items": [
-        { "id": "veg-grill-sandwich", "name": "Veg Grill Sandwich", "price": 79, "available": true, "image": "" },
-        { "id": "tandoori-sandwich", "name": "Tandoori Sandwich", "price": 89, "available": true, "image": "" },
-        { "id": "peri-peri-sandwich", "name": "Peri Peri Sandwich", "price": 89, "available": true, "image": "" },
-        { "id": "chutney-sandwich", "name": "Chutney Sandwich", "price": 89, "available": true, "image": "" },
-        { "id": "bbq-sandwich", "name": "BBQ Sandwich", "price": 89, "available": true, "image": "" },
-        { "id": "schezwan-sandwich", "name": "Schezwan Sandwich", "price": 89, "available": true, "image": "" },
-        { "id": "paneer-sandwich", "name": "Paneer Sandwich", "price": 110, "available": true, "image": "" },
-        { "id": "max-jumbo-grill-sandwich", "name": "Max Jumbo Grill Sandwich", "price": 129, "available": true, "image": "" },
-        { "id": "17s-special-sandwich", "name": "17's Special Sandwich", "price": 149, "available": true, "image": "" }
+        {
+          "id": "veg-grill-sandwich",
+          "name": "Veg Grill Sandwich",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/veg-grill-sandwich.jpg"
+        },
+        {
+          "id": "tandoori-sandwich",
+          "name": "Tandoori Sandwich",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/tandoori-sandwich.jpg"
+        },
+        {
+          "id": "peri-peri-sandwich",
+          "name": "Peri Peri Sandwich",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/peri-peri-sandwich.jpg"
+        },
+        {
+          "id": "chutney-sandwich",
+          "name": "Chutney Sandwich",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/chutney-sandwich.jpg"
+        },
+        {
+          "id": "bbq-sandwich",
+          "name": "BBQ Sandwich",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/bbq-sandwich.jpg"
+        },
+        {
+          "id": "schezwan-sandwich",
+          "name": "Schezwan Sandwich",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/schezwan-sandwich.jpg"
+        },
+        {
+          "id": "paneer-sandwich",
+          "name": "Paneer Sandwich",
+          "price": 110,
+          "available": true,
+          "image": "/src/assets/images/items/paneer-sandwich.jpg"
+        },
+        {
+          "id": "max-jumbo-grill-sandwich",
+          "name": "Max Jumbo Grill Sandwich",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/max-jumbo-grill-sandwich.jpg"
+        },
+        {
+          "id": "17s-special-sandwich",
+          "name": "17's Special Sandwich",
+          "price": 149,
+          "available": true,
+          "image": "/src/assets/images/items/17s-special-sandwich.jpg"
+        }
       ]
     },
     {
@@ -91,12 +277,48 @@
       "name": "Maggie Magic",
       "image": "/src/assets/images/maggie.jpg",
       "items": [
-        { "id": "plain-maggie", "name": "Plain Maggie", "price": null, "available": true, "image": "" },
-        { "id": "2x-masala-maggie", "name": "2x Masala Maggie", "price": null, "available": true, "image": "" },
-        { "id": "vegetable-maggie", "name": "Vegetable Maggie", "price": null, "available": true, "image": "" },
-        { "id": "butter-masala-maggie", "name": "Butter Masala Maggie", "price": null, "available": true, "image": "" },
-        { "id": "plain-cheese-maggie", "name": "Plain Cheese Maggie", "price": null, "available": true, "image": "" },
-        { "id": "vegetable-cheese-maggie", "name": "Vegetable Cheese Maggie", "price": null, "available": true, "image": "" }
+        {
+          "id": "plain-maggie",
+          "name": "Plain Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/plain-maggie.jpg"
+        },
+        {
+          "id": "2x-masala-maggie",
+          "name": "2x Masala Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/2x-masala-maggie.jpg"
+        },
+        {
+          "id": "vegetable-maggie",
+          "name": "Vegetable Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/vegetable-maggie.jpg"
+        },
+        {
+          "id": "butter-masala-maggie",
+          "name": "Butter Masala Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/butter-masala-maggie.jpg"
+        },
+        {
+          "id": "plain-cheese-maggie",
+          "name": "Plain Cheese Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/plain-cheese-maggie.jpg"
+        },
+        {
+          "id": "vegetable-cheese-maggie",
+          "name": "Vegetable Cheese Maggie",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/vegetable-cheese-maggie.jpg"
+        }
       ]
     },
     {
@@ -104,13 +326,55 @@
       "name": "Bread Blast",
       "image": "/src/assets/images/bread.jpg",
       "items": [
-        { "id": "maska-bun", "name": "Maska Bun", "price": null, "available": true, "image": "" },
-        { "id": "chocolate-maska-bun", "name": "Chocolate Maska Bun", "price": null, "available": true, "image": "" },
-        { "id": "bread-butter", "name": "Bread Butter", "price": null, "available": true, "image": "" },
-        { "id": "grill-bread-butter", "name": "Grill Bread Butter", "price": null, "available": true, "image": "" },
-        { "id": "bread-butter-jam", "name": "Bread Butter Jam", "price": null, "available": true, "image": "" },
-        { "id": "butter-garlic-bread", "name": "Butter Garlic Bread", "price": null, "available": true, "image": "" },
-        { "id": "cheese-garlic-bread", "name": "Cheese Garlic Bread", "price": null, "available": true, "image": "" }
+        {
+          "id": "maska-bun",
+          "name": "Maska Bun",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/maska-bun.jpg"
+        },
+        {
+          "id": "chocolate-maska-bun",
+          "name": "Chocolate Maska Bun",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-maska-bun.jpg"
+        },
+        {
+          "id": "bread-butter",
+          "name": "Bread Butter",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/bread-butter.jpg"
+        },
+        {
+          "id": "grill-bread-butter",
+          "name": "Grill Bread Butter",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/grill-bread-butter.jpg"
+        },
+        {
+          "id": "bread-butter-jam",
+          "name": "Bread Butter Jam",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/bread-butter-jam.jpg"
+        },
+        {
+          "id": "butter-garlic-bread",
+          "name": "Butter Garlic Bread",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/butter-garlic-bread.jpg"
+        },
+        {
+          "id": "cheese-garlic-bread",
+          "name": "Cheese Garlic Bread",
+          "price": null,
+          "available": true,
+          "image": "/src/assets/images/items/cheese-garlic-bread.jpg"
+        }
       ]
     },
     {
@@ -118,13 +382,55 @@
       "name": "Tea Treasury",
       "image": "/src/assets/images/tea.jpg",
       "items": [
-        { "id": "normal-tea", "name": "Normal Tea", "price": 20, "available": true, "image": "" },
-        { "id": "green-tea", "name": "Green Tea", "price": 20, "available": true, "image": "" },
-        { "id": "masala-tea", "name": "Masala Tea", "price": 25, "available": true, "image": "" },
-        { "id": "ginger-tea", "name": "Ginger Tea", "price": 25, "available": true, "image": "" },
-        { "id": "elaichi-tea", "name": "Elaichi Tea", "price": 25, "available": true, "image": "" },
-        { "id": "chocolate-tea", "name": "Chocolate Tea", "price": 30, "available": true, "image": "" },
-        { "id": "lemon-tea", "name": "Lemon Tea", "price": 30, "available": true, "image": "" }
+        {
+          "id": "normal-tea",
+          "name": "Normal Tea",
+          "price": 20,
+          "available": true,
+          "image": "/src/assets/images/items/normal-tea.jpg"
+        },
+        {
+          "id": "green-tea",
+          "name": "Green Tea",
+          "price": 20,
+          "available": true,
+          "image": "/src/assets/images/items/green-tea.jpg"
+        },
+        {
+          "id": "masala-tea",
+          "name": "Masala Tea",
+          "price": 25,
+          "available": true,
+          "image": "/src/assets/images/items/masala-tea.jpg"
+        },
+        {
+          "id": "ginger-tea",
+          "name": "Ginger Tea",
+          "price": 25,
+          "available": true,
+          "image": "/src/assets/images/items/ginger-tea.jpg"
+        },
+        {
+          "id": "elaichi-tea",
+          "name": "Elaichi Tea",
+          "price": 25,
+          "available": true,
+          "image": "/src/assets/images/items/elaichi-tea.jpg"
+        },
+        {
+          "id": "chocolate-tea",
+          "name": "Chocolate Tea",
+          "price": 30,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-tea.jpg"
+        },
+        {
+          "id": "lemon-tea",
+          "name": "Lemon Tea",
+          "price": 30,
+          "available": true,
+          "image": "/src/assets/images/items/lemon-tea.jpg"
+        }
       ]
     },
     {
@@ -132,14 +438,62 @@
       "name": "Coffee Collection",
       "image": "/src/assets/images/coffee.jpg",
       "items": [
-        { "id": "normal-coffee", "name": "Normal Coffee", "price": 25, "available": true, "image": "" },
-        { "id": "almond-coffee", "name": "Almond Coffee", "price": 50, "available": true, "image": "" },
-        { "id": "cappuccino-coffee", "name": "Cappuccino Coffee", "price": 70, "available": true, "image": "" },
-        { "id": "hazelnut-coffee", "name": "Hazelnut Coffee", "price": 50, "available": true, "image": "" },
-        { "id": "chocolate-coffee", "name": "Chocolate Coffee", "price": 50, "available": true, "image": "" },
-        { "id": "cold-coffee", "name": "Cold Coffee", "price": 79, "available": true, "image": "" },
-        { "id": "cold-coffee-with-ice-cream", "name": "Cold Coffee with Ice Cream", "price": 99, "available": true, "image": "" },
-        { "id": "cold-coffee-with-oreo", "name": "Cold Coffee with Oreo", "price": 99, "available": true, "image": "" }
+        {
+          "id": "normal-coffee",
+          "name": "Normal Coffee",
+          "price": 25,
+          "available": true,
+          "image": "/src/assets/images/items/normal-coffee.jpg"
+        },
+        {
+          "id": "almond-coffee",
+          "name": "Almond Coffee",
+          "price": 50,
+          "available": true,
+          "image": "/src/assets/images/items/almond-coffee.jpg"
+        },
+        {
+          "id": "cappuccino-coffee",
+          "name": "Cappuccino Coffee",
+          "price": 70,
+          "available": true,
+          "image": "/src/assets/images/items/cappuccino-coffee.jpg"
+        },
+        {
+          "id": "hazelnut-coffee",
+          "name": "Hazelnut Coffee",
+          "price": 50,
+          "available": true,
+          "image": "/src/assets/images/items/hazelnut-coffee.jpg"
+        },
+        {
+          "id": "chocolate-coffee",
+          "name": "Chocolate Coffee",
+          "price": 50,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-coffee.jpg"
+        },
+        {
+          "id": "cold-coffee",
+          "name": "Cold Coffee",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/cold-coffee.jpg"
+        },
+        {
+          "id": "cold-coffee-with-ice-cream",
+          "name": "Cold Coffee with Ice Cream",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/cold-coffee-with-ice-cream.jpg"
+        },
+        {
+          "id": "cold-coffee-with-oreo",
+          "name": "Cold Coffee with Oreo",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/cold-coffee-with-oreo.jpg"
+        }
       ]
     },
     {
@@ -147,13 +501,55 @@
       "name": "Shake Station",
       "image": "/src/assets/images/shake.jpg",
       "items": [
-        { "id": "vanilla-shake", "name": "Vanilla Shake", "price": 79, "available": true, "image": "" },
-        { "id": "butterscotch-shake", "name": "Butterscotch Shake", "price": 79, "available": true, "image": "" },
-        { "id": "mango-shake", "name": "Mango Shake", "price": 89, "available": true, "image": "" },
-        { "id": "strawberry-shake", "name": "Strawberry Shake", "price": 89, "available": true, "image": "" },
-        { "id": "chocolate-shake", "name": "Chocolate Shake", "price": 89, "available": true, "image": "" },
-        { "id": "chocolate-oreo-shake", "name": "Chocolate & Oreo", "price": 99, "available": true, "image": "" },
-        { "id": "kitkat-shake", "name": "Kitkat Shake", "price": 99, "available": true, "image": "" }
+        {
+          "id": "vanilla-shake",
+          "name": "Vanilla Shake",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/vanilla-shake.jpg"
+        },
+        {
+          "id": "butterscotch-shake",
+          "name": "Butterscotch Shake",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/butterscotch-shake.jpg"
+        },
+        {
+          "id": "mango-shake",
+          "name": "Mango Shake",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/mango-shake.jpg"
+        },
+        {
+          "id": "strawberry-shake",
+          "name": "Strawberry Shake",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/strawberry-shake.jpg"
+        },
+        {
+          "id": "chocolate-shake",
+          "name": "Chocolate Shake",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-shake.jpg"
+        },
+        {
+          "id": "chocolate-oreo-shake",
+          "name": "Chocolate & Oreo",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-oreo-shake.jpg"
+        },
+        {
+          "id": "kitkat-shake",
+          "name": "Kitkat Shake",
+          "price": 99,
+          "available": true,
+          "image": "/src/assets/images/items/kitkat-shake.jpg"
+        }
       ]
     },
     {
@@ -161,13 +557,55 @@
       "name": "Scoop & Sip",
       "image": "/src/assets/images/thickshake.jpg",
       "items": [
-        { "id": "butterscotch-thick-shake", "name": "Butterscotch Thick Shake", "price": 139, "available": true, "image": "" },
-        { "id": "vanilla-thick-shake", "name": "Vanilla Thick Shake", "price": 139, "available": true, "image": "" },
-        { "id": "chocolate-thick-shake", "name": "Chocolate Thick Shake", "price": 149, "available": true, "image": "" },
-        { "id": "kitkat-thick-shake", "name": "Kitkat Thick Shake", "price": 149, "available": true, "image": "" },
-        { "id": "strawberry-thick-shake", "name": "Strawberry Thick Shake", "price": 159, "available": true, "image": "" },
-        { "id": "chocolate-oreo-thick-shake", "name": "Chocolate & Oreo Shake", "price": 169, "available": true, "image": "" },
-        { "id": "hazelnut-thick-shake", "name": "Hazelnut Thick Shake", "price": 169, "available": true, "image": "" }
+        {
+          "id": "butterscotch-thick-shake",
+          "name": "Butterscotch Thick Shake",
+          "price": 139,
+          "available": true,
+          "image": "/src/assets/images/items/butterscotch-thick-shake.jpg"
+        },
+        {
+          "id": "vanilla-thick-shake",
+          "name": "Vanilla Thick Shake",
+          "price": 139,
+          "available": true,
+          "image": "/src/assets/images/items/vanilla-thick-shake.jpg"
+        },
+        {
+          "id": "chocolate-thick-shake",
+          "name": "Chocolate Thick Shake",
+          "price": 149,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-thick-shake.jpg"
+        },
+        {
+          "id": "kitkat-thick-shake",
+          "name": "Kitkat Thick Shake",
+          "price": 149,
+          "available": true,
+          "image": "/src/assets/images/items/kitkat-thick-shake.jpg"
+        },
+        {
+          "id": "strawberry-thick-shake",
+          "name": "Strawberry Thick Shake",
+          "price": 159,
+          "available": true,
+          "image": "/src/assets/images/items/strawberry-thick-shake.jpg"
+        },
+        {
+          "id": "chocolate-oreo-thick-shake",
+          "name": "Chocolate & Oreo Shake",
+          "price": 169,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-oreo-thick-shake.jpg"
+        },
+        {
+          "id": "hazelnut-thick-shake",
+          "name": "Hazelnut Thick Shake",
+          "price": 169,
+          "available": true,
+          "image": "/src/assets/images/items/hazelnut-thick-shake.jpg"
+        }
       ]
     },
     {
@@ -175,12 +613,48 @@
       "name": "Mojito Magazine",
       "image": "/src/assets/images/mojito.jpg",
       "items": [
-        { "id": "mint-mojito", "name": "Mint Mojito", "price": 69, "available": true, "image": "" },
-        { "id": "blue-lagoon", "name": "Blue Lagoon", "price": 79, "available": true, "image": "" },
-        { "id": "orange-mojito", "name": "Orange Mojito", "price": 79, "available": true, "image": "" },
-        { "id": "watermelon-mojito", "name": "Watermelon Mojito", "price": 79, "available": true, "image": "" },
-        { "id": "strawberry-mojito", "name": "Strawberry Mojito", "price": 89, "available": true, "image": "" },
-        { "id": "jamun-mojito", "name": "Jamun Mojito", "price": 89, "available": true, "image": "" }
+        {
+          "id": "mint-mojito",
+          "name": "Mint Mojito",
+          "price": 69,
+          "available": true,
+          "image": "/src/assets/images/items/mint-mojito.jpg"
+        },
+        {
+          "id": "blue-lagoon",
+          "name": "Blue Lagoon",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/blue-lagoon.jpg"
+        },
+        {
+          "id": "orange-mojito",
+          "name": "Orange Mojito",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/orange-mojito.jpg"
+        },
+        {
+          "id": "watermelon-mojito",
+          "name": "Watermelon Mojito",
+          "price": 79,
+          "available": true,
+          "image": "/src/assets/images/items/watermelon-mojito.jpg"
+        },
+        {
+          "id": "strawberry-mojito",
+          "name": "Strawberry Mojito",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/strawberry-mojito.jpg"
+        },
+        {
+          "id": "jamun-mojito",
+          "name": "Jamun Mojito",
+          "price": 89,
+          "available": true,
+          "image": "/src/assets/images/items/jamun-mojito.jpg"
+        }
       ]
     },
     {
@@ -188,11 +662,41 @@
       "name": "Seasonal Shots",
       "image": "/src/assets/images/shots.jpg",
       "items": [
-        { "id": "jamun-shots", "name": "Jamun Shots", "price": 129, "available": true, "image": "" },
-        { "id": "guava-shots", "name": "Guava Shots", "price": 129, "available": true, "image": "" },
-        { "id": "mango-shots", "name": "Mango Shots", "price": 129, "available": true, "image": "" },
-        { "id": "strawberry-shots", "name": "Strawberry Shots", "price": 129, "available": true, "image": "" },
-        { "id": "chocolate-shots", "name": "Chocolate Shots", "price": 149, "available": true, "image": "" }
+        {
+          "id": "jamun-shots",
+          "name": "Jamun Shots",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/jamun-shots.jpg"
+        },
+        {
+          "id": "guava-shots",
+          "name": "Guava Shots",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/guava-shots.jpg"
+        },
+        {
+          "id": "mango-shots",
+          "name": "Mango Shots",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/mango-shots.jpg"
+        },
+        {
+          "id": "strawberry-shots",
+          "name": "Strawberry Shots",
+          "price": 129,
+          "available": true,
+          "image": "/src/assets/images/items/strawberry-shots.jpg"
+        },
+        {
+          "id": "chocolate-shots",
+          "name": "Chocolate Shots",
+          "price": 149,
+          "available": true,
+          "image": "/src/assets/images/items/chocolate-shots.jpg"
+        }
       ]
     },
     {
@@ -200,10 +704,37 @@
       "name": "Hydration Heaven",
       "image": "/src/assets/images/hydration.jpg",
       "items": [
-        { "id": "mineral-water", "name": "Mineral Water", "price": null, "priceText": "₹10 - ₹20", "available": true, "image": "" },
-        { "id": "soft-drinks", "name": "Soft Drinks", "price": 49, "available": true, "image": "" },
-        { "id": "energy-drinks", "name": "Energy Drinks", "price": null, "priceText": "As per MRP", "available": true, "image": "" },
-        { "id": "diet-drinks", "name": "Diet Drinks", "price": null, "priceText": "As per MRP", "available": true, "image": "" }
+        {
+          "id": "mineral-water",
+          "name": "Mineral Water",
+          "price": null,
+          "priceText": "₹10 - ₹20",
+          "available": true,
+          "image": "/src/assets/images/items/mineral-water.jpg"
+        },
+        {
+          "id": "soft-drinks",
+          "name": "Soft Drinks",
+          "price": 49,
+          "available": true,
+          "image": "/src/assets/images/items/soft-drinks.jpg"
+        },
+        {
+          "id": "energy-drinks",
+          "name": "Energy Drinks",
+          "price": null,
+          "priceText": "As per MRP",
+          "available": true,
+          "image": "/src/assets/images/items/energy-drinks.jpg"
+        },
+        {
+          "id": "diet-drinks",
+          "name": "Diet Drinks",
+          "price": null,
+          "priceText": "As per MRP",
+          "available": true,
+          "image": "/src/assets/images/items/diet-drinks.jpg"
+        }
       ]
     }
   ]
