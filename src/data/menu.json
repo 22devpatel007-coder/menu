@@ -17,7 +17,12 @@
     "instagram": "",
     "hours": "",
     "currencySymbol": "₹",
-    "logo": "/assets/aistudio/logo.png"
+    "logo": "/assets/aistudio/logo.png",
+    "socialLinks": [
+      { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/cafehome17_" },
+      { "id": "google-review", "label": "Review us", "url": "https://scan4feedback.com/r/cafe-hom-17-vvn" },
+      { "id": "google-maps", "label": "Find us", "url": "https://www.google.com/maps/search/?api=1&query=Cafe+HOM%2717+Anand" }
+    ]
   },
   "categories": [
     {

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { instagramUrl, safeHttpsUrl, safeImageUrl, telHref } from '../lib/format.js';
+import { instagramUrl, resolveSocialLinks, safeHttpsUrl, safeImageUrl, telHref } from '../lib/format.js';
+import SocialLinks from './SocialLinks.jsx';
 import Sticker from './Sticker.jsx';
 
 export default function Footer({ cafe }) {
@@ -9,7 +10,11 @@ export default function Footer({ cafe }) {
   const phoneHref = telHref(cafe?.phone);
   const igHref = instagramUrl(cafe?.instagram);
   const hours = typeof cafe?.hours === 'string' ? cafe.hours.trim() : '';
-  const hasButtons = Boolean(mapsHref || phoneHref || igHref);
+  const socials = resolveSocialLinks(cafe?.socialLinks);
+  const hasSocial = (id) => socials.some((s) => s.id === id);
+  const showMaps = Boolean(mapsHref) && !hasSocial('google-maps');
+  const showIg = Boolean(igHref) && !hasSocial('instagram');
+  const hasButtons = Boolean(showMaps || phoneHref || showIg || socials.length);
 
   useEffect(() => {
     setLogoFailed(false);
@@ -47,7 +52,7 @@ export default function Footer({ cafe }) {
 
         {hasButtons && (
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-            {mapsHref && (
+            {showMaps && (
               <a
                 href={mapsHref}
                 target="_blank"
@@ -67,7 +72,7 @@ export default function Footer({ cafe }) {
               </a>
             )}
 
-            {igHref && (
+            {showIg && (
               <a
                 href={igHref}
                 target="_blank"
@@ -77,6 +82,8 @@ export default function Footer({ cafe }) {
                 Instagram
               </a>
             )}
+
+            <SocialLinks links={socials} variant="label" />
           </div>
         )}
 
