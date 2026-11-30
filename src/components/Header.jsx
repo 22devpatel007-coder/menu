@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { safeImageUrl } from '../lib/format.js';
+import SocialLinks from './SocialLinks.jsx';
+import { resolveSocialLinks, safeImageUrl } from '../lib/format.js';
 import Sticker from './Sticker.jsx';
 
 export default function Header({ cafe, showcasePhotos = [] }) {
@@ -9,6 +10,7 @@ export default function Header({ cafe, showcasePhotos = [] }) {
 
   const logoSrc = safeImageUrl(cafe?.logo);
   const heroSrc = safeImageUrl(cafe?.heroImage);
+  const socials = resolveSocialLinks(cafe?.socialLinks);
 
   useEffect(() => {
     setLogoFailed(false);
@@ -45,7 +47,11 @@ export default function Header({ cafe, showcasePhotos = [] }) {
         </p>
       )}
 
-      <div aria-hidden="true" className="mx-auto mt-5 h-px w-16 bg-gold" />
+      {socials.length > 0 ? (
+  <SocialLinks links={socials} variant="icon" className="mt-5" />
+) : (
+  <div aria-hidden="true" className="mx-auto mt-5 h-px w-16 bg-gold" />
+)}
 
       {heroSrc && !heroFailed ? (
         <img
