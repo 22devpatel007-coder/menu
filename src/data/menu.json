@@ -10,7 +10,7 @@
   "cafe": {
     "name": "HOM'17",
     "fullName": "Cafe HOM'17",
-    "tagline": "Good Food, Good Mood",
+    "tagline": "House Of Moments!",
     "address": "G/5, Anushambhu Vandana Building, Karamsad-Vidhyanagar Road, Near ISKCON, Anand, Gujarat 388120",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+HOM%2717+Anand",
     "phone": "+919876543211",
@@ -146,28 +146,28 @@
         {
           "id": "farm-fresh-pizza",
           "name": "Farm Fresh Pizza",
-          "price": null,
+          "price": 149,
           "available": true,
           "image": "/src/assets/images/items/farm-fresh-pizza.jpg"
         },
         {
           "id": "peri-peri-veg-pizza",
           "name": "Peri Peri Veg Pizza",
-          "price": null,
+          "price": 189,
           "available": true,
           "image": "/src/assets/images/items/peri-peri-veg-pizza.jpg"
         },
         {
           "id": "paneer-veg-pizza",
           "name": "Paneer Veg Pizza",
-          "price": null,
+          "price": 210,
           "available": true,
           "image": "/src/assets/images/items/paneer-veg-pizza.jpg"
         },
         {
           "id": "cheese-corn-pizza",
           "name": "Cheese Corn Pizza",
-          "price": null,
+          "price": 210,
           "available": true,
           "image": "/src/assets/images/items/cheese-corn-pizza.jpg"
         }
@@ -293,35 +293,35 @@
         {
           "id": "2x-masala-maggie",
           "name": "2x Masala Maggie",
-          "price": null,
+          "price": 49,
           "available": true,
           "image": "/src/assets/images/items/2x-masala-maggie.jpg"
         },
         {
           "id": "vegetable-maggie",
           "name": "Vegetable Maggie",
-          "price": null,
+          "price": 59,
           "available": true,
           "image": "/src/assets/images/items/vegetable-maggie.jpg"
         },
         {
           "id": "butter-masala-maggie",
           "name": "Butter Masala Maggie",
-          "price": null,
+          "price": 69,
           "available": true,
           "image": "/src/assets/images/items/butter-masala-maggie.jpg"
         },
         {
           "id": "plain-cheese-maggie",
           "name": "Plain Cheese Maggie",
-          "price": null,
+          "price": 79,
           "available": true,
           "image": "/src/assets/images/items/plain-cheese-maggie.jpg"
         },
         {
           "id": "vegetable-cheese-maggie",
           "name": "Vegetable Cheese Maggie",
-          "price": null,
+          "price": 89,
           "available": true,
           "image": "/src/assets/images/items/vegetable-cheese-maggie.jpg"
         }
@@ -342,42 +342,42 @@
         {
           "id": "chocolate-maska-bun",
           "name": "Chocolate Maska Bun",
-          "price": null,
+          "price": 49,
           "available": true,
           "image": "/src/assets/images/items/chocolate-maska-bun.jpg"
         },
         {
           "id": "bread-butter",
           "name": "Bread Butter",
-          "price": null,
+          "price": 79,
           "available": true,
           "image": "/src/assets/images/items/bread-butter.jpg"
         },
         {
           "id": "grill-bread-butter",
           "name": "Grill Bread Butter",
-          "price": null,
+          "price": 59,
           "available": true,
           "image": "/src/assets/images/items/grill-bread-butter.jpg"
         },
         {
           "id": "bread-butter-jam",
           "name": "Bread Butter Jam",
-          "price": null,
+          "price": 59,
           "available": true,
           "image": "/src/assets/images/items/bread-butter-jam.jpg"
         },
         {
           "id": "butter-garlic-bread",
           "name": "Butter Garlic Bread",
-          "price": null,
+          "price": 129,
           "available": true,
           "image": "/src/assets/images/items/butter-garlic-bread.jpg"
         },
         {
           "id": "cheese-garlic-bread",
           "name": "Cheese Garlic Bread",
-          "price": null,
+          "price": 169,
           "available": true,
           "image": "/src/assets/images/items/cheese-garlic-bread.jpg"
         }
